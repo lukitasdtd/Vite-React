@@ -1,0 +1,155 @@
+:root {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+/* Contenedor principal del contenido */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Contenedor de navegación */
+.navigation-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Botones de navegación */
+.nav-button {
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 auto;
+}
+
+.nav-button:hover:not(:disabled) {
+  background-color: #374151;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.nav-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Indicador de navegación */
+.nav-indicator {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 8px 20px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 80px;
+  text-align: center;
+}
+
+.nav-text {
+  font-weight: 600;
+}
+
+/* Contenedor del post actual */
+.current-post-container {
+  width: 100%;
+  max-width: 800px;
+  margin: center;
+}
+
+/* Responsive Design para navegación */
+@media (max-width: 768px) {
+  .navigation-container {
+    gap: 16px;
+    max-width: 400px;
+  }
+  
+  .nav-button {
+    padding: 10px 20px;
+    font-size: 14px;
+    min-width: 100px;
+  }
+  
+  .nav-indicator {
+    padding: 6px 16px;
+    font-size: 12px;
+    min-width: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navigation-container {
+    flex-direction: column;
+    gap: 12px;
+    max-width: 300px;
+  }
+  
+  .nav-button {
+    width: 100%;
+    padding: 12px 20px;
+  }
+  
+  .nav-indicator {
+    order: -1;
+    width: 100%;
+  }
+  
+  .main-content {
+    gap: 24px;
+  }
+}
+
+/* Ajustes para el post individual */
+.post-card {
+  margin: 0 auto;
+}
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+}
+/* Asegurar que todo esté centrado */
+.app-container,
+.content-wrapper,
+.header,
+.main-content,
+.posts-container,
+.current-post-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-title,
+.header-subtitle,
+.post-title,
+.post-body,
+.post-meta,
+.footer-text,
+.footer-subtext {
+  text-align: center;
+}
